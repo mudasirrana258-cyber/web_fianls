@@ -1,0 +1,5 @@
+{
+    "Action": ["Mad Max: Fury Road", "The Dark Knight", "Gladiator", "John Wick", "Inception", "Die Hard", "Terminator 2", "The Raid"],
+    "Comedy": ["Superbad", "The Hangover", "Step Brothers", "21 Jump Street", "Anchorman", "The Big Lebowski", "Airplane!"],
+    "Sci-Fi": ["Interstellar", "The Matrix", "Blade Runner 2049", "Arrival", "Dune", "Alien", "The Thing"]
+}
